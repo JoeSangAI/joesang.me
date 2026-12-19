@@ -25,8 +25,8 @@
 - PPT-GOD：内容导演、视觉导演、精调导演三个 Agent 协作，风格一致、品牌准确，交付可继续修改的 PPTX。
 - deck-studio：先锁定内容，再逐页选择可编辑、纯图或混合路线，最后检查交付的 PPTX。
 ### 团队提效
-- 在场：Mac 上的会议录音、实时原文和旁听助理，让 AI 听见会议，也读懂你的项目。 https://github.com/JoeSangAI/zaichang
-- Tako：黏在哪个窗口，哪里就有智能。看得见、能替你操作，发送键永远留给你。 https://github.com/JoeSangAI/Tako
+- 在场：Mac 会议助理。边开会边追问，趁大家还在，做出第一稿。 https://joesang.me/zaichang/
+- Tako：把小章鱼拖到 Mac 窗口旁。说一句，草稿就写在原处。 https://joesang.me/tako/
 - 资料归档 Skills：把会议、项目资料和公众号文章整理成完整记录，持续维护项目的长期上下文。 https://github.com/JoeSangAI/archive-project-meetings-general
 
 ## 服务
